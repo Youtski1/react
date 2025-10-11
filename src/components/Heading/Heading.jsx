@@ -1,10 +1,18 @@
 import "./Heading.css"
 
 
-function Heading({ text }) {
+function Heading({ text, width, height}) {
 
     return (
-        <h2 className="heading">{text}</h2>
+        <h2 
+        className="heading"
+        style={{
+            width:width,
+            height:height
+        }}
+        >
+            {text}
+        </h2>
     );
 };
 

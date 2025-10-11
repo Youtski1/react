@@ -1,10 +1,11 @@
 import "./Button.css";
 
-function Button({ width, hight, text }) {
+function Button({ width, hight, text, onClick }) {
 
     return (
     <button
     className="button"
+    onClick={onClick}
     style={{
         width:width,
         hight:hight

@@ -1,17 +1,20 @@
 import "./InputField.css"
 
-function InputField({ placeholder, width, hight }) {
+function InputField({ placeholder, width, hight, iconSearch, onChage }) {
     return (
-        <input
-        className="input_field"
-        placeholder={placeholder}
-        type="search"
-        style={{
-            width:width,
-            hight:hight
-        }}
-        >
-        </input>
+        <>
+            {iconSearch && <img className="input_icon" src="/public/icon_search.svg" alt="" />}
+            <input
+            className={iconSearch ? "input_field input_field--movie-search" : "input_field"}
+            placeholder={placeholder}
+            type="search"
+            onChange={onChage}
+            style={{
+                width:width,
+                hight:hight
+            }}
+            />
+        </>
     );
 };
 
