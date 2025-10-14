@@ -1,4 +1,4 @@
-import "./RatingButton.css";
+import style from "./RatingButton.module.css";
 import { useState } from "react";
 
 
@@ -17,7 +17,7 @@ function RatingButton({ grade, setGrade }) {
     };
 
     return (
-        <div className="rating_button" onClick={increaseGrade}>
+        <div className={style["rating_button"]} onClick={increaseGrade}>
             {grade}
         </div>
     )

@@ -1,11 +1,11 @@
-import "./Paragraph.css"
+import style from "./Paragraph.module.css";
 
 
 function Paragraph( {height, width, text } ) {
 
     return (
         <p
-        className="paragraph"
+        className={style.paragraph}
         style={{
             width:width,
             height:height

@@ -9,7 +9,6 @@
     font-size: 14px;
     line-height: 114%;
     color: #b6b8c0;
-
 }
 
 .search_field {
@@ -17,13 +16,13 @@
 }
 
 .input_icon{
-    position: relative;
-    left: 4%;
+    position: absolute;
+    top: 357px;
+    left: 215px;
 }
 
 
 body:has(.input_field--movie-search) .input_field{
-    position: relative;
     padding-left: 5%;
 }
 

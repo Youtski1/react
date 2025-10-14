@@ -1,13 +1,13 @@
-import "./BoardCardMovie.css";
+import style from "./BoardCardMovie.module.css";
 import CardMovie from "../CardMovie/CardMovie"
 
 
 function BoardCardMovie({ movies }) {
 
     return (
-        <ol className="list_card_movies">
+        <ol className={style["list_card_movies"]}>
             {movies.map(movie => (
-                <li className="list__element" key={movie.id}>
+                <li className={style["list__element"]} key={movie.id}>
                     <CardMovie 
                     title={movie.title}
                     cover={movie.id}
