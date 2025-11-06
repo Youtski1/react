@@ -1,10 +1,10 @@
-import "./Button.css";
+import style from "./Button.module.css";
 
 function Button({ width, hight, text, onClick }) {
 
     return (
     <button
-    className="button"
+    className={style.button}
     onClick={onClick}
     style={{
         width:width,

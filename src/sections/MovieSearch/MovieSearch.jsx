@@ -1,4 +1,4 @@
-import "./MovieSearch.css";
+import style from "./MovieSearch.module.css";
 import Heading from "../../components/Heading/Heading";
 import Paragraph from "../../components/Paragraph/Paragraph";
 import Button from "../../components/Button/Button";
@@ -18,8 +18,8 @@ function MovieSearch() {
     };
 
     return (
-        <section className="movie_search">
-            <div className='search_page__header'>
+        <section className={style["movie_search"]}>
+            <div className={style['search_page__header']}>
                 <Heading
                 text={"Поиск"}
                 />
@@ -30,7 +30,7 @@ function MovieSearch() {
                 text={"Введите название фильма, сериала или мультфильма для поиска и добавления в избранное."}
                 />
             </div>
-            <div className='search_page__body'>
+            <div className={style['search_page__body']}>
                 <InputField
                 width={"384px"}
                 height={"64px"}

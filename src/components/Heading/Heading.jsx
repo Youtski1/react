@@ -1,11 +1,11 @@
-import "./Heading.css"
+import style from "./Heading.module.css"
 
 
 function Heading({ text, width, height}) {
 
     return (
         <h2 
-        className="heading"
+        className={style.heading}
         style={{
             width:width,
             height:height

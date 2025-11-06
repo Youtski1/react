@@ -1,9 +1,9 @@
-import "./ButtonLink.css";
+import style from "./ButtonLink.module.css";
 
 function ButtonLink({ children }) {
 
     return (
-        <a className="button_link">
+        <a className={style["button_link"]}>
             {children}
         </a>
     );

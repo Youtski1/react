@@ -1,17 +1,21 @@
-import "./InputField.css"
+import { useEffect, useState } from "react";
+import style from "./InputField.module.css"
+import cn from "classnames";
 
-function InputField({ placeholder, width, hight, iconSearch, onChage }) {
+function InputField({ valid=true, placeholder, width, height, iconSearch=false, onChage, ...props }) {
+
     return (
         <>
-            {iconSearch && <img className="input_icon" src="/public/icon_search.svg" alt="" />}
+            {iconSearch && <img className={style["input_icon"]} src="/public/icon_search.svg" alt="" />}
             <input
-            className={iconSearch ? "input_field input_field--movie-search" : "input_field"}
+            {...props}
+            className={cn(style['input_field'], {[style["input_field--movie-search"]]: iconSearch}, {[style["invalid"]]: !valid})}
             placeholder={placeholder}
             type="search"
             onChange={onChage}
             style={{
                 width:width,
-                hight:hight
+                height:height
             }}
             />
         </>

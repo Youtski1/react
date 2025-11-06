@@ -1,29 +1,38 @@
-import "./Navigation.css";
+import style from "./Navigation.module.css";
 import ButtonLink from "../../components/ButtonLink/ButtonLink";
+import { use } from "react";
 
-function Navigation() {
+
+function Navigation({ user }) {
 
     return (
-        <nav className="navigation">
-            <ul className="navigation__list">
-                <li className="navigation__element">
+        <nav className={style.navigation}>
+            <ul className={style["navigation__list"]}>
+                <li className={style["navigation__element"]}>
                     <ButtonLink>
                         <img src="/public/bookmark.svg" alt="" />
                     </ButtonLink>
                 </li>
-                <li className="navigation__element">
+                <li className={style["navigation__element"]}>
                     <ButtonLink>
                         Поиск фильмов
                     </ButtonLink>
                 </li>
-                <li className="navigation__element">
+                <li className={style["navigation__element"]}>
                     <ButtonLink>
                         Мои фильмы
                     </ButtonLink>
                 </li>
-                <li className="navigation__element">
+                {user && 
+                    <li className={style["navigation__element--user"]}>
+                        <ButtonLink>
+                            {user}
+                        </ButtonLink>
+                    </li>
+                }
+                <li className={style["navigation__element"]}>
                     <ButtonLink>
-                        Войти
+                        {user ? 'Выйти' : 'Войти'}
                     </ButtonLink>
                 </li>
             </ul>
