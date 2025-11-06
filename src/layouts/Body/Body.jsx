@@ -1,4 +1,4 @@
-
+import style from "./Body.module.css";
 
 function Body({ children }) {
 
